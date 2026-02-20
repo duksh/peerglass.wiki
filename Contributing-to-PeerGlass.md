@@ -312,7 +312,7 @@ Also add the route string to the `routes` list in `test_peerglass.py` (Test 8).
 - **GitHub Discussions:** https://github.com/duksh/peerglass/discussions — best for questions
 - **GitHub Issues:** https://github.com/duksh/peerglass/issues — for bugs and feature requests
 - **README:** https://github.com/duksh/peerglass#readme — full documentation
-- **DEMO.md:** https://github.com/duksh/peerglass/blob/main/DEMO.md — example queries
+- **DEMO.md:** https://github.com/duksh/peerglass/wiki/PeerGlass-Demo — example queries
 
 ---
 
