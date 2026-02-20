@@ -1,6 +1,6 @@
 # 🔍 PeerGlass — Live Demo Guide
 
-This page shows real PeerGlass queries running inside **Claude Desktop**.
+This page shows real PeerGlass queries that be run on any MCP compliant AI client, for this demo **Claude Desktop** is being used.
 Every result below is live data fetched from the actual RIR RDAP servers,
 RPKI validators, BGP routing tables, and PeeringDB — not model recall.
 
